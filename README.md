@@ -6,10 +6,25 @@ Software Engineering student at the Syrian Virtual University (SVU) and Front-En
 
 ### Technical Stack
 
-* **Core Languages:** C#, JavaScript (ES6+), HTML5, CSS3
-* **Web Engineering:** Tailwind CSS, REST APIs
-* **Development & Version Control:** Visual Studio, Visual Studio Code, Git, GitHub
-* **Design Engineering:** Figma, Framer
+* **Core Languages:** 
+  ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+  ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+* **Web Engineering:** 
+  ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+  ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=postman&logoColor=white)
+
+* **Development & Version Control:** 
+  ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visual-studio&logoColor=white)
+  ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+  ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+* **Design Engineering:** 
+  ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+  ![Framer](https://img.shields.io/badge/Framer-0055FF?style=flat-square&logo=framer&logoColor=white)
 
 ---
 
@@ -30,7 +45,7 @@ Software Engineering student at the Syrian Virtual University (SVU) and Front-En
 
 ### Contact
 
-* **Email:** hasanhadba1@gmail.com
-* **WhatsApp:** +963983273100
-* **X:** [@HassanHadba](https://x.com/HassanHadba)
-* **Instagram:** [hasan_hadba](https://www.instagram.com/hasan_hadba/?__pwa=1)
+* **Email:** ![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white) hasanhadba1@gmail.com
+* **WhatsApp:** ![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white) +963983273100
+* **X:** ![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white) [@HassanHadba](https://x.com/HassanHadba)
+* **Instagram:** ![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white) [hasan_hadba](https://www.instagram.com/hasan_hadba/?__pwa=1)
