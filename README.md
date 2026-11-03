@@ -38,14 +38,14 @@ Software Engineering student at the Syrian Virtual University (SVU) and Front-En
 
 ### Curated Collections
 
-* **[FrontEnd-Elite](https://github.com/stars/hasan-hadba/lists/frontend-elite):** High-end web interfaces and responsive layouts.
-* **[JS Logic & DOM Mastery](https://github.com/stars/hasan-hadba/lists/js-logic-dom-mastery):** Algorithmic implementations, DOM manipulation, and interactive state logic.
+* ![Frontend Elite](https://img.shields.io/badge/UI%2FUX-Elite-000000?style=flat-square&logo=frontendmentor&logoColor=white) **[FrontEnd-Elite](https://github.com/stars/hasan-hadba/lists/frontend-elite):** High-end web interfaces and responsive layouts.
+* ![JS Mastery](https://img.shields.io/badge/Logic-Mastery-F7DF1E?style=flat-square&logo=javascript&logoColor=black) **[JS Logic & DOM Mastery](https://github.com/stars/hasan-hadba/lists/js-logic-dom-mastery):** Algorithmic implementations, DOM manipulation, and interactive state logic.
 
 ---
 
 ### Contact
 
-* **Email:** ![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white) hasanhadba1@gmail.com
-* **WhatsApp:** ![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white) +963983273100
-* **X:** ![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white) [@HassanHadba](https://x.com/HassanHadba)
-* **Instagram:** ![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white) [hasan_hadba](https://www.instagram.com/hasan_hadba/?__pwa=1)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:hasanhadba1@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/963983273100)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/HassanHadba)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/hasan_hadba/?__pwa=1)
