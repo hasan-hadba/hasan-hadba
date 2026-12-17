@@ -1,13 +1,13 @@
 # Hasan Hadba
 
-Software Engineering student at the Syrian Virtual University (SVU) and Front-End Developer. Focused on software architecture, clean code practices, and computer science fundamentals. Dedicated to building performant web interfaces backed by structured logic rather than superficial aesthetics.
+Informatics Engineering Student at the Syrian Virtual University (SVU) | Front-End Developer & Framer Expert, aiming to specialize in AI Engineering. Focused on software architecture, clean code practices, and computer science fundamentals. Dedicated to building performant web interfaces backed by structured logic and clean design.
 
 ---
 
 ### Technical Stack
 
 * **Core Languages:** C#, JavaScript (ES6+), HTML5, CSS3
-* **Web Engineering:** Tailwind CSS, REST APIs
+* **Web Engineering:** Tailwind CSS, REST APIs, React
 * **Development & Version Control:** Visual Studio, Visual Studio Code, Git, GitHub
 * **Design Engineering:** Figma, Framer
 
@@ -16,8 +16,8 @@ Software Engineering student at the Syrian Virtual University (SVU) and Front-En
 ### Current Focus
 
 * **Computer Science & Backend:** Strengthening software engineering principles and system logic using C# and .NET.
-* **Advanced Web Development:** Deepening expertise in advanced JavaScript execution models, DOM manipulation, and asynchronous data handling.
-* **Roadmap:** Establishing a rigorous engineering baseline prior to adopting component-based frameworks such as React.
+* **Advanced Web Development:** Diving deeper into advanced JavaScript execution models, DOM manipulation, and asynchronous data handling.
+* **Next Step & AI Roadmap:** Building a strong engineering foundation before moving into component based frameworks like Reakt, while gradually exploring AI fundamentals.
 
 ---
 
@@ -34,3 +34,4 @@ Software Engineering student at the Syrian Virtual University (SVU) and Front-En
 * **WhatsApp:** [+963983273100](https://wa.me/963983273100)
 * **X:** [@HassanHadba](https://x.com/HassanHadba)
 * **Instagram:** [hasan_hadba](https://www.instagram.com/hasan_hadba/?__pwa=1)
+* **My little corner on the web:** [Hasan Hadba Archive](https://hasanhadbaarchive.framer.website/)
